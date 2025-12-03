@@ -1,0 +1,62 @@
+{
+    "name": "teodor",
+    "age": 34,
+    "aging": true,
+    "ambitions": [
+      "rich",
+      "healthy",
+      "happy"
+    ],
+    "thoughts": [
+      {
+        "type": "complex",
+        "weight": 10,
+        "topic": "sports",
+        "content": {
+          "content": "I should play more sports or go to the gym",
+          "priority": 40,
+          "steps": [
+            {
+              "name": "get dressed",
+              "difficulty": 1
+            },
+            {
+              "name": "go to the gym",
+              "difficulty": 2
+            },
+            {
+              "name": "don't quit",
+              "difficulty": 100
+            }
+          ]
+        }
+      },
+      {
+        "type": "simple",
+        "weight": 50,
+        "topic": "health",
+        "content": "I should reduce drinking and smoking"
+      }
+    ],
+    "brainMiasma": {
+      "periodicity": [
+        {
+          "every": "day",
+          "trigger": null,
+          "topic": "random stupidity",
+          "damage": 50,
+          "canBeFixed": false,
+          "legacy": true
+        },
+        {
+          "every": null,
+          "trigger": "awkward shit",
+          "damage": 200,
+          "canBeFixed": true,
+          "legacy": true
+        }
+      ],
+      "startYear": "1991"
+    }
+  }
+  
